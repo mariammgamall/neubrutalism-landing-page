@@ -5,10 +5,12 @@
 [![Flexbox](https://img.shields.io/badge/Layout-Flexbox-brightgreen?style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox)
 [![Responsive](https://img.shields.io/badge/Design-Responsive-orange?style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design)
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mariammgamall/neubrutalism-landing-page)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://neubrutalism-landing-page.vercel.app/)
 
 > **Modern Neubrutalist Blog Landing Page**  
 > Recreating **The UX Review** blog landing page using **pure HTML5** and **beginner vanilla CSS** in a bold, trendy **Neubrutalism** visual style with standard Flexbox layouts, position properties, and responsive media queries for mobile and tablet screens.
 > 
+> 🌐 **Live Demo**: [https://neubrutalism-landing-page.vercel.app/](https://neubrutalism-landing-page.vercel.app/)  
 > 🔗 **GitHub Repository**: [https://github.com/mariammgamall/neubrutalism-landing-page](https://github.com/mariammgamall/neubrutalism-landing-page)
 
 ## 📸 Screenshots Showcase
